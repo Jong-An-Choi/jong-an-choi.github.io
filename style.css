@@ -39,7 +39,8 @@ ul, ol { padding: 0; }
 .top .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 2px 28px; padding-top: 12px; padding-bottom: 12px; }
 .top a { color: var(--ink); text-decoration: none; }
 .top a:hover { color: var(--accent); text-decoration: underline; }
-.name { font-weight: 700; }
+.top a[aria-current] { color: var(--accent); font-weight: 600; }
+.top .name { font-weight: 700; }
 .top nav { display: flex; flex-wrap: wrap; gap: 2px 22px; font-size: 15px; }
 
 /* Introduction */
@@ -85,6 +86,26 @@ a.title:hover { text-decoration: underline; }
 .award { font-weight: 600; color: var(--accent); }
 .note { margin-bottom: 24px; color: var(--muted); font-size: 15px; }
 
+/* Papers with a figure on the left */
+.papers li + li { margin-top: 36px; }
+/* Keeps the number level with the top of the figure */
+.papers li::before { content: "\200b"; display: block; height: 0; }
+.paper { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 14px 24px; align-items: start; }
+.figure img { display: block; width: 100%; height: auto; border: 1px solid var(--line); }
+.media { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 14px; }
+.media figure { flex: 0 1 205px; min-width: 0; margin: 0; }
+.media .cover { flex-basis: 120px; }
+.media img, .media video { display: block; width: 100%; height: auto; }
+.media video { aspect-ratio: 16 / 9; background: #000; }
+figcaption { margin-top: 6px; color: var(--muted); font-size: 14px; line-height: 1.4; }
+figcaption.award { color: var(--accent); }
+.credit { margin: 32px 0 0; }
+
+/* Heading on the Publications and Conferences pages */
+.pagehead { padding: 40px 0; background: var(--tint); }
+.pagehead h1 { font-size: 36px; line-height: 1.2; letter-spacing: -0.01em; }
+.pagehead p { margin-top: 6px; color: var(--muted); }
+
 footer { padding: 32px 0 48px; border-top: 1px solid var(--line); color: var(--muted); font-size: 15px; }
 
 @media (max-width: 760px) {
@@ -100,6 +121,13 @@ footer { padding: 32px 0 48px; border-top: 1px solid var(--line); color: var(--m
   .role { margin-top: 20px; font-size: 17px; }
   .section { grid-template-columns: minmax(0, 1fr); padding: 40px 0; }
   .dates li { grid-template-columns: minmax(0, 1fr); }
+  .pagehead { padding: 28px 0; }
+  .pagehead h1 { font-size: 28px; }
+  .list { padding-left: 26px; }
+  .paper { grid-template-columns: minmax(0, 1fr); }
+  .figure { max-width: 420px; }
+  .media figure { flex-basis: 420px; }
+  .media .cover { flex-basis: 120px; }
 }
 
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
