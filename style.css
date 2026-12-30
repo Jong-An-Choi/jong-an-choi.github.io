@@ -72,6 +72,7 @@ h3 { font-size: 17px; line-height: 1.4; }
 .dates li + li { margin-top: 22px; }
 .when { color: var(--muted); font-variant-numeric: tabular-nums; }
 .detail { display: block; color: var(--muted); }
+.org { color: var(--ink); }
 
 /* Publications, conferences, patents */
 .list { padding-left: 34px; }
