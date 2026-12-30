@@ -53,11 +53,12 @@ ul, ol { padding: 0; }
 .intro .wrap { display: grid; grid-template-columns: 200px minmax(0, 1fr); grid-template-rows: auto 1fr; column-gap: 40px; }
 .photo { grid-row: 1 / 3; width: 100%; height: auto; border-radius: 4px; }
 .intro h1 { font-size: 48px; line-height: 1.1; letter-spacing: -0.02em; }
+/* Top of the photo level with the top of the letters in the name */
+.photo { margin-top: 10px; }
+:lang(ko) .photo { margin-top: 5px; }
 .role { margin-top: 12px; font-size: 18px; }
 .links { margin-top: 20px; list-style: none; }
 .links li { padding: 3px 0; }
-/* One blank line above */
-.links .gap { margin-top: 1.6em; }
 .links a { display: inline-block; }
 
 /* Sections: title on the left, content on the right */
@@ -137,7 +138,7 @@ footer { padding: 32px 0 48px; border-top: 1px solid var(--line); color: var(--m
   .top nav a { padding: 4px 0; }
   .intro { padding: 32px 0; }
   .intro .wrap { grid-template-columns: 112px minmax(0, 1fr); grid-template-rows: auto; column-gap: 20px; }
-  .photo { grid-row: 1; }
+  .photo, :lang(ko) .photo { grid-row: 1; margin-top: 0; }
   .intro h1 { align-self: center; font-size: 28px; }
   .profile { grid-column: 1 / 3; }
   .role { margin-top: 20px; font-size: 17px; }
