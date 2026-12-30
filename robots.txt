@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jong-an-choi.github.io/sitemap.xml
